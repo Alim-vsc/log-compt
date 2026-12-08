@@ -44,5 +44,7 @@ if s==5:
 if s==6:
     a=int(input("entre le chiffre : "))
     print(cosinus(a))
-
-
+def logarithme_neperien(x):
+    if x <= 0:
+        return "erreur"
+    return math.log(x)
